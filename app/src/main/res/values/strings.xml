@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">SnapSave</string>
+    <string name="app_tagline">Public Spotlight &amp; Story Saver</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- First Launch Notice -->
+    <string name="notice_title">Public Content Only</string>
+    <string name="notice_body">Download only public content for personal use. Respect creators\' rights.</string>
+    <string name="notice_confirm">Understood</string>
+
+    <!-- Home Screen -->
+    <string name="home_headline">Save public Snapchat videos</string>
+    <string name="home_subtitle">Paste a public Spotlight or Story link to preview and save it to your gallery.</string>
+    <string name="home_url_label">Snapchat link</string>
+    <string name="home_url_placeholder">https://www.snapchat.com/spotlight/...</string>
+    <string name="home_paste_button">Paste</string>
+    <string name="home_download_button">Download</string>
+    <string name="home_save_video_button">Save to Gallery</string>
+    <string name="home_clear_input_cd">Clear link input</string>
+    <string name="home_clipboard_detected">Link detected from clipboard</string>
+    <string name="home_clipboard_empty">Clipboard does not contain text</string>
+    <string name="home_resolving_label">Resolving public video metadata</string>
+    <string name="home_quality_section">Quality</string>
+    <string name="home_preview_creator_unknown">Public Creator</string>
+    <string name="home_preview_untitled">Snapchat Video</string>
+    <string name="home_saved_location_hint">Saves to Movies/SnapSave</string>
+    <string name="home_how_it_works_title">Ready when you are</string>
+    <string name="home_how_it_works_body">Copy any public Snapchat Spotlight or Story link, or share it directly from Snapchat to SnapSave.</string>
+
+    <!-- Active Download Card -->
+    <string name="download_status_downloading">Downloading</string>
+    <string name="download_status_paused">Paused</string>
+    <string name="download_status_saving">Saving to gallery</string>
+    <string name="download_status_completed">Saved to Movies/SnapSave</string>
+    <string name="download_action_pause">Pause</string>
+    <string name="download_action_resume">Resume</string>
+    <string name="download_action_cancel">Cancel</string>
+    <string name="download_action_dismiss">Dismiss</string>
+    <string name="download_action_open">Open</string>
+
+    <!-- Error States -->
+    <string name="error_title_invalid_link">Invalid Snapchat link</string>
+    <string name="error_message_invalid_link">Enter a valid public Snapchat Spotlight or Story URL from snapchat.com.</string>
+    <string name="error_title_private_content">Private or unavailable content</string>
+    <string name="error_message_private_content">Private content cannot be downloaded. Only publicly shared Spotlight and Story videos are supported.</string>
+    <string name="error_title_no_internet">No internet connection</string>
+    <string name="error_message_no_internet">Check your connection and try again.</string>
+    <string name="error_title_wifi_only">Wi-Fi required</string>
+    <string name="error_message_wifi_only">Wi-Fi-only downloads are enabled in Settings. Connect to Wi-Fi or turn off that option.</string>
+    <string name="error_title_storage_full">Device storage full</string>
+    <string name="error_message_storage_full">Not enough free storage space to save this video. Free up space and try again.</string>
+    <string name="error_title_generic">Could not load video</string>
+    <string name="error_message_generic">Unable to extract a downloadable video from this link. Try again in a moment.</string>
+    <string name="error_action_retry">Try again</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Downloads</string>
+    <string name="history_subtitle">Saved in Movies/SnapSave</string>
+    <string name="history_empty_title">No downloads yet</string>
+    <string name="history_empty_body">Videos you save from Snapchat will appear here for quick playback and sharing.</string>
+    <string name="history_action_play">Play</string>
+    <string name="history_action_share">Share</string>
+    <string name="history_action_open_external">Open in external player</string>
+    <string name="history_action_delete">Delete</string>
+    <string name="history_delete_confirm_title">Remove download?</string>
+    <string name="history_delete_confirm_body">You can remove this entry from history or also delete the video file from your device gallery.</string>
+    <string name="history_delete_history_only">Remove from history</string>
+    <string name="history_delete_with_file">Delete file too</string>
+    <string name="history_cancel">Cancel</string>
+    <string name="history_file_missing">This video file is no longer available on your device.</string>
+    <string name="history_more_options_cd">Video options</string>
+    <string name="history_thumbnail_cd">Video thumbnail</string>
+    <string name="history_player_close_cd">Close video player</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_section_downloads">Downloads</string>
+    <string name="settings_quality_label">Default video quality</string>
+    <string name="settings_quality_best">Highest available</string>
+    <string name="settings_quality_balanced">Standard (720p)</string>
+    <string name="settings_quality_saver">Data saver (480p)</string>
+    <string name="settings_wifi_only_title">Wi-Fi only downloads</string>
+    <string name="settings_wifi_only_subtitle">Only download video files when connected to Wi-Fi</string>
+    <string name="settings_notifications_title">Download notifications</string>
+    <string name="settings_notifications_enabled">Progress notifications are enabled</string>
+    <string name="settings_notifications_disabled">Tap to allow background progress notifications</string>
+    <string name="settings_section_storage">Storage</string>
+    <string name="settings_clear_history_title">Clear download history</string>
+    <string name="settings_clear_history_subtitle">Removes history entries without deleting gallery files</string>
+    <string name="settings_clear_history_confirm">Clear all entries from download history? Saved video files in Movies/SnapSave will remain on your device.</string>
+    <string name="settings_clear_history_action">Clear history</string>
+    <string name="settings_history_cleared">Download history cleared</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_about_version">Version 1.0.0</string>
+    <string name="settings_about_disclaimer">SnapSave downloads only publicly accessible Snapchat Spotlight and Story videos for personal use. Private stories and accounts cannot be downloaded. Respect creators\' rights.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Video Downloads</string>
+    <string name="notification_channel_description">Shows download progress and completion status for saved videos.</string>
+    <string name="notification_title_downloading">Downloading video</string>
+    <string name="notification_title_paused">Download paused</string>
+    <string name="notification_title_saving">Saving to gallery</string>
+    <string name="notification_title_complete">Saved to Movies/SnapSave</string>
+    <string name="notification_title_failed">Download failed</string>
+</resources>

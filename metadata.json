@@ -1,0 +1,6 @@
+{
+  "name": "SnapSave",
+  "description": "Download publicly available Snapchat Spotlight and Story videos directly to your device gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
